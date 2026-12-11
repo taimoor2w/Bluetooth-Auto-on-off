@@ -28,17 +28,18 @@ A native Android (Kotlin + Jetpack Compose + Material 3) application that automa
 
 ### Prerequisites
 
-- **Android Studio**: A version supporting AGP `9.1.1` and `compileSdk = 37`
+- **Android Studio**: Ladybug / Meerkat / Narwhal or newer (supporting AGP `8.13.2` and `compileSdk = 36`)
 - **JDK**: JDK 17 or JDK 21
 - **Android SDK**:
-  - Android SDK Platform 37 (`platforms;android-37`)
+  - Android SDK Platform 36 (`platforms;android-36`)
+  - Android SDK Build-Tools `36.0.0`
   - Android SDK Platform-Tools (`adb`)
 
 ### Option 1: Open & Build in Android Studio (Recommended)
 
 1. Open Android Studio -> **File -> Open** and select:
    `C:\Users\haris\.gemini\antigravity\scratch\BluetoothAutoOff`
-2. Allow Android Studio to run **Gradle Sync** (it will use `gradle/wrapper/gradle-wrapper.properties` to provision Gradle `9.3.1` and download dependencies from Google Maven and Maven Central).
+2. Allow Android Studio to run **Gradle Sync** (it will use `gradle/wrapper/gradle-wrapper.properties` to provision Gradle `8.13` and download dependencies from Google Maven and Maven Central).
 3. Connect a physical Android device (with USB Debugging enabled) or start an Android Emulator (API 26–36).
 4. Click **Run ('app')** (`Shift+F10`).
 
@@ -47,7 +48,7 @@ A native Android (Kotlin + Jetpack Compose + Material 3) application that automa
 If building from a terminal outside Android Studio, first generate the Gradle wrapper JAR once using a local Gradle 8.13+ installation (the repository intentionally omits binary `.jar` artifacts):
 
 ```bash
-gradle wrapper --gradle-version 9.3.1
+gradle wrapper --gradle-version 8.13
 ```
 
 Then run unit tests and build APKs:

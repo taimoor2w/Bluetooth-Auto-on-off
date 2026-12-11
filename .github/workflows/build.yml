@@ -27,12 +27,12 @@ jobs:
         uses: android-actions/setup-android@v3
         with:
           cmdline-tools-version: "15859902"
-          packages: platform-tools platforms;android-37
+          packages: platform-tools platforms;android-36
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: "9.3.1"
+          gradle-version: "8.13"
 
       - name: Run unit tests and assemble debug APK
         working-directory: BluetoothAutoOff
