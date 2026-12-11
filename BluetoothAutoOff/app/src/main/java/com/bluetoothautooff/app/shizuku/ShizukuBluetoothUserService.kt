@@ -7,7 +7,7 @@ import android.content.AttributionSource
 import android.content.Context
 import android.os.Build
 import android.os.IBinder
-import android.os.Process
+import android.os.Process as AndroidProcess
 import android.provider.Settings
 import androidx.annotation.Keep
 import org.json.JSONObject
@@ -37,7 +37,7 @@ class ShizukuBluetoothUserService : IBluetoothControlService.Stub {
         exitProcess(0)
     }
 
-    override fun getProcessUid(): Int = Process.myUid()
+    override fun getProcessUid(): Int = AndroidProcess.myUid()
 
     override fun getBluetoothEnabledState(): Int {
         val ctx = serviceContext
@@ -75,7 +75,7 @@ class ShizukuBluetoothUserService : IBluetoothControlService.Stub {
     }
 
     override fun disableBluetooth(): String {
-        val uid = Process.myUid()
+        val uid = AndroidProcess.myUid()
         val logs = mutableListOf<String>()
 
         if (getBluetoothEnabledState() == 0) {
