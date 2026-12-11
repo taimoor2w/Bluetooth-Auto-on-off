@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Bluetooth Auto-Off</string>
+    <string name="channel_timer_name">Active Countdown Timer</string>
+    <string name="channel_timer_desc">Shows the remaining Bluetooth auto-off countdown while a timer is active.</string>
+    <string name="channel_alerts_name">Bluetooth Deactivation Alerts</string>
+    <string name="channel_alerts_desc">Reports automatic Bluetooth deactivation successes, failures, and permission issues.</string>
+    <string name="channel_schedules_name">Scheduled Tasks</string>
+    <string name="channel_schedules_desc">Alerts for scheduled Bluetooth auto-off tasks and missed executions.</string>
+</resources>
