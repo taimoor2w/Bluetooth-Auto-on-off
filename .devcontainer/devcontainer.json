@@ -1,0 +1,25 @@
+{
+  "name": "Bluetooth Auto-Off Android",
+  "image": "mcr.microsoft.com/devcontainers/java:1-21-bookworm",
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "remoteEnv": {
+    "ANDROID_HOME": "/opt/android-sdk",
+    "ANDROID_SDK_ROOT": "/opt/android-sdk"
+  },
+  "postCreateCommand": "bash .devcontainer/setup-android.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "redhat.java",
+        "vscjava.vscode-gradle",
+        "fwcd.kotlin"
+      ]
+    }
+  }
+}
